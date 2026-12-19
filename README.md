@@ -3,11 +3,11 @@
 </p>
 
 <p align="center">
-  <img src="assets/avatar-enhanced.png" alt="Harsh Jogani" width="230" />
+  <img src="assets/suit-enhanced.png" alt="Harsh Jogani" width="230" />
   &nbsp;&nbsp;
-  <img src="assets/avatar-voxel-3d.gif" alt="Harsh Jogani as a 3D voxel model" width="230" />
+  <img src="assets/suit-voxel-3d.gif" alt="Harsh Jogani as a 3D voxel model" width="230" />
   &nbsp;&nbsp;
-  <img src="assets/avatar-minecraft.png" alt="Harsh Jogani as a Minecraft-style block portrait" width="230" />
+  <img src="assets/suit-blocks.png" alt="Harsh Jogani as a Minecraft-style block portrait" width="230" />
 </p>
 <p align="center"><sub>the real one &nbsp;·&nbsp; built block by block &nbsp;·&nbsp; player skin</sub></p>
 
