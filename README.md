@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero-banner.webp" alt="Harsh Jogani: ML systems and full-stack developer" width="100%" />
+  <img src="assets/block-world.webp" alt="Harsh Jogani: a looping pixel block world with a miner, a robot coder, a cat, a chicken and a jelly cube" width="100%" />
 </p>
 
 <p align="center">
