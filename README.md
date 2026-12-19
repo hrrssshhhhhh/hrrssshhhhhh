@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/block-world.webp" alt="Harsh Jogani: a looping pixel block world with a miner, a robot coder, a cat, a chicken and a jelly cube" width="100%" />
+  <img src="assets/block-world-2.webp" alt="Harsh Jogani: a looping pixel block world with a miner, a robot coder, a cat, a chicken and a jelly cube" width="100%" />
 </p>
 
 <p align="center">
