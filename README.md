@@ -1,9 +1,18 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Harsh%20Jogani&fontSize=64&fontColor=ffffff&fontAlignY=36&desc=ML%20Systems%20%C2%B7%20Full-stack%20%C2%B7%20Future%20MS%20in%20CS&descSize=20&descAlignY=58&animation=fadeIn" alt="Harsh Jogani" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Harsh%20Jogani&fontSize=64&fontColor=ffffff&fontAlignY=36&desc=ML%20Systems%20%C2%B7%20Full-stack%20%C2%B7%20Next%20level%20loading...&descSize=20&descAlignY=58&animation=fadeIn" alt="Harsh Jogani" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=640&lines=I+build+software+and+then+measure+it.;Model+serving+%C2%B7+dynamic+batching+%C2%B7+ONNX+%2F+INT8;Neuroevolution+from+scratch+in+TypeScript;Medical+image+segmentation+with+PyTorch;Applying+for+an+MS+in+Computer+Science" alt="Typing intro" />
+  <img src="assets/avatar-enhanced.png" alt="Harsh Jogani" width="230" />
+  &nbsp;&nbsp;
+  <img src="assets/avatar-voxel-3d.gif" alt="Harsh Jogani as a 3D voxel model" width="230" />
+  &nbsp;&nbsp;
+  <img src="assets/avatar-minecraft.png" alt="Harsh Jogani as a Minecraft-style block portrait" width="230" />
+</p>
+<p align="center"><sub>the real one &nbsp;·&nbsp; built block by block &nbsp;·&nbsp; player skin</sub></p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=640&lines=I+build+software+and+then+measure+it.;Model+serving+%C2%B7+dynamic+batching+%C2%B7+ONNX+%2F+INT8;Neuroevolution+from+scratch+in+TypeScript;Medical+image+segmentation+with+PyTorch;Next+chapter+loading...+%F0%9F%8E%93" alt="Typing intro" />
 </p>
 
 <p align="center">
@@ -20,7 +29,7 @@ I build software and then measure it. Most of my recent work is about ML systems
 - 💼 Software Developer at Multitrade Softech, Ahmedabad (Python, relational databases)
 - 🎓 B.Tech in Information Technology, Gandhinagar University, 2022–2026, CGPA 9.12/10 (9.67 in the final semester)
 - 🏆 Best 7th Semester Project Award, Gandhinagar University
-- 🎯 Applying for an MS in Computer Science, with ML systems and applied machine learning as my focus
+- 🎓 Next quest: going deeper into ML systems research
 
 ## Selected work
 
