@@ -1,0 +1,46 @@
+name: Render banner
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/banner.py"
+      - ".github/workflows/render-banner.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: render-banner
+  cancel-in-progress: true
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q libcairo2
+          pip install -q numpy opencv-python-headless pillow cairocffi
+
+      - name: Get the title font
+        run: curl -fsSL -o Montserrat.ttf "https://github.com/google/fonts/raw/main/ofl/montserrat/Montserrat%5Bwght%5D.ttf"
+
+      - name: Render banner
+        run: python scripts/banner.py
+
+      - name: Commit banner
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add assets/sunrise-valley.webp
+          git commit -m "Render sunrise valley banner" || { echo "No changes"; exit 0; }
+          git pull --rebase
+          git push
