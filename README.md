@@ -7,9 +7,9 @@
 </p>
 
 <p align="center">
-  <a href="https://portfolio-drab-one-86.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0f2027?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://harsh-jogani.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0f2027?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/harsh-jogani-bb5222265/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://portfolio-drab-one-86.vercel.app/harsh-jogani-resume.pdf"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-2c5364?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Résumé" /></a>
+  <a href="https://harsh-jogani.vercel.app/Harsh_Jogani_Resume.pdf"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-2c5364?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Résumé" /></a>
   <a href="mailto:harshjogani1303@gmail.com"><img src="https://img.shields.io/badge/Email-203a43?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
